@@ -1,0 +1,6 @@
+{
+  "name": "ClockText",
+  "description": "ClockText — Trích xuất và tóm tắt tài liệu PDF (chọn trang A–B), PPTX, DOC/DOCX, hình ảnh (OCR), video và link video, giữ đủ ý theo cấu trúc ngắn gọn dễ thuộc.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
