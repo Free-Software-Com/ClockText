@@ -19,7 +19,7 @@
   <!-- Thư viện xử lý trực tiếp trên trình duyệt (CDN tùy chọn, có fallback khi offline) -->
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
   <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mammoth@1.8.0/mammoth.browser.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
 
   <!-- Logic ứng dụng tách riêng -->
@@ -159,7 +159,7 @@
           <!-- Pane: File Upload -->
           <div id="pane-file">
             <div class="dropzone" id="dropzone">
-              <input type="file" id="fileInput" accept=".pdf,.pptx,.ppt,.doc,.docx,.png,.jpg,.jpeg,.webp,.gif,.bmp,.mp4,.webm,.mov,.ogg,.mkv,.srt,.vtt,.txt" />
+              <input type="file" id="fileInput" accept=".pdf,.pptx,.ppt,.doc,.docx,.png,.jpg,.jpeg,.webp,.gif,.bmp,.mp4,.webm,.mov,.ogg,.mkv,.srt,.vtt,.txt,.md,.csv,.json" />
               <div class="dropzone-icon">
                 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                   <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
@@ -175,7 +175,7 @@
                 <span class="type-tag tag-doc">.DOC / .DOCX</span>
                 <span class="type-tag tag-img">PNG / JPG / WEBP</span>
                 <span class="type-tag tag-vid">MP4 / WEBM / MOV</span>
-                <span class="type-tag tag-link">SRT / VTT / TXT</span>
+                <span class="type-tag tag-link">TXT / MD / CSV / JSON / SRT</span>
               </div>
             </div>
 
